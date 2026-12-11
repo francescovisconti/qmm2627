@@ -47,4 +47,4 @@ Reproducibility is also assessed: the paper must be accompanied by code and data
 |-------------|-----|
 | Assignment 1 — *Measure and control* | 29 October 2026, 12:00 |
 | Assignment 2 — *Design or assess?* | 6 December 2026, 23:59, by email |
-| Final paper | Within four weeks of the last session |
+| Final paper | 8 January 2027, 23:59, by email |
